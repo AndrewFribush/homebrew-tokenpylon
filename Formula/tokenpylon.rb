@@ -3,7 +3,7 @@
 class Tokenpylon < Formula
   desc "TokenPylon collector: LLM API call metadata, local usage page, shared price evidence"
   homepage "https://tokenpylon.com/docs"
-  version "0.7.0"
+  version "0.7.1"
   license :cannot_represent
 
   livecheck do
@@ -13,22 +13,22 @@ class Tokenpylon < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.0/tokenpylon_0.7.0_darwin_arm64.tar.gz"
-      sha256 "038facefff81518e296f2cd44a1f5fa263ed0b83c96cd7889b7bd4fee412f831"
+      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_darwin_arm64.tar.gz"
+      sha256 "04cfab2522f3cb028a73510c640ab9feb03e0d1267941469244ab5f3651faeff"
     end
     on_intel do
-      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.0/tokenpylon_0.7.0_darwin_amd64.tar.gz"
-      sha256 "592ae1ea7ed549c2f2298bd67528372b3d79b6639f883ba89ab936f962315039"
+      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_darwin_amd64.tar.gz"
+      sha256 "5cb532adedd99d745f9a4ee3d61420b0c83eb1e676881478d7313fd1d8e200bc"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.0/tokenpylon_0.7.0_linux_arm64.tar.gz"
-      sha256 "93ae66d8b5338eec412daf2d06dae443f71bd119b97deb3322d5c747b5621988"
+      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_linux_arm64.tar.gz"
+      sha256 "2e373acdf2dac19321ee6cb8ba76c2ef9c3b336b848273193e37bf569e9a64fd"
     end
     on_intel do
-      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.0/tokenpylon_0.7.0_linux_amd64.tar.gz"
-      sha256 "6e114ca5fcee50ebb60fcbe362f5cd8ac6a7fda6c5abd6588e6d4b1fd734c392"
+      url "https://github.com/AndrewFribush/tokenpylon-releases/releases/download/v0.7.1/tokenpylon_0.7.1_linux_amd64.tar.gz"
+      sha256 "25be86306a602a6f1b8fc70022c391b36589fdc17d4380ec70b18758d8509d71"
     end
   end
 
